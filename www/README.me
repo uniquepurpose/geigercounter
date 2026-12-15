@@ -1,0 +1,7 @@
+mkdir -p /var/lib/geiger
+
+# Create token
+openssl rand -hex 32 > /var/lib/geiger/token
+
+chown www-data:www-data /var/lib/geiger
+chmod 750 /var/lib/geiger
